@@ -1,0 +1,6 @@
+{
+  "name": "Postventa Analytics — Gestión de Taller",
+  "description": "Panel analítico integral para la gestión de taller: facturación, cumplimiento presupuestario, comparativas interanuales, previsiones por horas disponibles y control de obra en curso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
